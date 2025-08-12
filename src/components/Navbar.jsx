@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import logo from '/src/image/nav-logo.png';
-import PageLink from './PageLink';
+import PageLinks from './PageLinks';
 import SocialLink from './SocialLink';
 
 const Navbar = () => {
@@ -15,7 +15,7 @@ const Navbar = () => {
                 <img src={logo} alt="" className="logo"/>
 
                 <div className="main-menu">
-                    <PageLink groupName="menu-list" itemName="menu-item"/>
+                    <PageLinks groupName="menu-list" itemName="menu-item"/>
                 </div>
                 <div className="icon-menu">
                     <SocialLink />
@@ -26,7 +26,7 @@ const Navbar = () => {
                         <i className="fa-solid fa-bars fa-2x"></i>
                     </div>
                     <div className={isToggle ? "mobile-menu-items active" : "mobile-menu-items"}>
-                        <PageLink groupName="mobile-menu-list" itemName=""/>
+                        <PageLinks groupName="mobile-menu-list" itemName=""/>
                     </div>
                 </div>
             </div>

@@ -1,17 +1,16 @@
 import React from 'react';
+import { sociallinks } from '../data';
 
 const SocialLink = () => {
     return (
         <ul className="icon-list">
-            <li className="icon-item">
-                <a href="https://www.facebook.com/?locale=zh_HK"><i className="fa-brands fa-facebook"></i></a>
-            </li>
-            <li className="icon-item">
-                <a href="https://x.com/"><i className="fa-brands fa-twitter"></i></a>
-            </li>
-            <li className="icon-item">
-                <a href="https://www.threads.com/?hl=zh-hk"><i className="fa-brands fa-threads"></i></a>
-            </li>
+            {sociallinks.map((link) => (
+                <li className="icon-item" key={link.id}>
+                    <a href={link.hyperlink}>
+                        <i className={link.icon}></i>
+                    </a>
+                </li>
+            ))}
         </ul>
     );
 }

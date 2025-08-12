@@ -1,25 +1,16 @@
 import React from 'react'
+import Title from "./Title"
+import Service from './Service';
+import { services } from '../data';
 
 const Services = () => {
     return (
         <section className="services" id="services">
-            <h2>our <span className="text-secondary">services</span></h2>
+            <Title title="our" subtitle="services" />
             <div className="services-content">
-                <div className="services-item">
-                    <i className="fa-solid fa-wallet"></i>
-                    <h3>saving money</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-                </div>
-                <div className="services-item">
-                    <i className="fa-solid fa-tree"></i>
-                    <h3>endless hiking</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div className="services-item">
-                    <i className="fa-solid fa-socks"></i>
-                    <h3>amazing comfort</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
+                {services.map((service) => (
+                    <Service key={service.id}{... service} />
+                ))}
             </div>
         </section>
     );
